@@ -17,9 +17,15 @@ A Power Apps form and Power Automate flows that replaced a Word-based credit not
 4. The requester is notified and the record is updated
 
 ## Screenshots (sample data only)
+
+# Forms
 ![Form](screenshots/form.png)
 ![Form](screenshots/form1.png)
 ![Form](screenshots/form2.png)
+
+# Email
+![Form](screenshots/approval-email.png)
+
 ## Built with
 Power Apps, Power Automate, SharePoint Online, Office 365 Outlook, Excel Online
 
