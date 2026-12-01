@@ -18,7 +18,8 @@ A Power Apps form and Power Automate flows that replaced a Word-based credit not
 
 ## Screenshots (sample data only)
 ![Form](screenshots/form.png)
-
+![Form](screenshots/form1.png)
+![Form](screenshots/form2.png)
 ## Built with
 Power Apps, Power Automate, SharePoint Online, Office 365 Outlook, Excel Online
 
