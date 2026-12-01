@@ -18,12 +18,12 @@ A Power Apps form and Power Automate flows that replaced a Word-based credit not
 
 ## Screenshots (sample data only)
 
-# Forms
+### Forms
 ![Form](screenshots/form.png)
 ![Form](screenshots/form1.png)
 ![Form](screenshots/form2.png)
 
-# Email
+### Email
 ![Form](screenshots/approval-email.png)
 
 ## Built with
